@@ -33,6 +33,7 @@ This project demonstrates how AI tools can be integrated into a Python applicati
 ## 🧠 How It Works
 
 ```text
+```text
               USER
                 │
                 ▼
@@ -53,6 +54,7 @@ This project demonstrates how AI tools can be integrated into a Python applicati
                 │
                 ▼
         Practice Question
+
 🛠️ Technologies Used
 Technology	Purpose
 Python	Application development
